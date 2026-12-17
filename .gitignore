@@ -1,0 +1,13 @@
+# Advent of Code puzzle inputs (the author asks not to share them)
+input*.txt
+sortedInput.txt
+
+# Retold puzzle descriptions (the author asks not to share puzzle text)
+adventOfCode24/day17/README*.md
+
+# Dependencies
+node_modules/
+
+# IDE and OS files
+.idea/
+.DS_Store

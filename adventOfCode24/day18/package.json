@@ -1,0 +1,13 @@
+{
+  "name": "day18",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "tsc day18a.ts && node day18a.js",
+    "startb": "tsc day18b.ts && node day18b.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1"
+  }
+}
